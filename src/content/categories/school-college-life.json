@@ -1,0 +1,96 @@
+{
+  "id": "school-college-life",
+  "name": "School & College Life",
+  "words": [
+    {
+      "id": "school-college-life_01",
+      "main": "Mass Bunk",
+      "related": "Proxy Attendance",
+      "farRelated": "Warden's Round"
+    },
+    {
+      "id": "school-college-life_02",
+      "main": "Internal Marks",
+      "related": "Assignment Copy",
+      "farRelated": "Last Night Panic"
+    },
+    {
+      "id": "school-college-life_03",
+      "main": "Hostel Curfew",
+      "related": "Warden Check",
+      "farRelated": "Late Night Escape"
+    },
+    {
+      "id": "school-college-life_04",
+      "main": "Record Book",
+      "related": "Lab Coat",
+      "farRelated": "Viva Panic"
+    },
+    {
+      "id": "school-college-life_05",
+      "main": "Backbench",
+      "related": "First Bench",
+      "farRelated": "Surprise Test"
+    },
+    {
+      "id": "school-college-life_06",
+      "main": "Fake Signature",
+      "related": "Parent Meeting",
+      "farRelated": "Report Card Day"
+    },
+    {
+      "id": "school-college-life_07",
+      "main": "Tour Bus DJ",
+      "related": "Traveller Van",
+      "farRelated": "Teacher's Warning"
+    },
+    {
+      "id": "school-college-life_08",
+      "main": "Hall Ticket",
+      "related": "Exam Marksheet",
+      "farRelated": "Missing Roll Number"
+    },
+    {
+      "id": "school-college-life_09",
+      "main": "PT Period",
+      "related": "Recess Bell",
+      "farRelated": "Canteen Rush"
+    },
+    {
+      "id": "school-college-life_10",
+      "main": "Canteen Credit",
+      "related": "Borrowed Pen",
+      "farRelated": "Month-End Settlement"
+    },
+    {
+      "id": "school-college-life_11",
+      "main": "Farewell Function",
+      "related": "Fresher's Day",
+      "farRelated": "Group Photo"
+    },
+    {
+      "id": "school-college-life_12",
+      "main": "Extra Class",
+      "related": "Tuition Center",
+      "farRelated": "Sunday Sacrifice"
+    },
+    {
+      "id": "school-college-life_13",
+      "main": "Chalk Piece Throw",
+      "related": "Duster Aim",
+      "farRelated": "Strict Teacher"
+    },
+    {
+      "id": "school-college-life_14",
+      "main": "Result Website Crash",
+      "related": "Marksheet Delay",
+      "farRelated": "Refresh Button"
+    },
+    {
+      "id": "school-college-life_15",
+      "main": "Science Record",
+      "related": "Chart Paper",
+      "farRelated": "Last Minute Submission"
+    }
+  ]
+}

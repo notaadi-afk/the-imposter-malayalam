@@ -1,0 +1,96 @@
+{
+  "id": "food-drink",
+  "name": "Food & Drink",
+  "words": [
+    {
+      "id": "food-drink_01",
+      "main": "Puttu",
+      "related": "Idiyappam",
+      "farRelated": "Steel Plate"
+    },
+    {
+      "id": "food-drink_02",
+      "main": "Pazham Pori",
+      "related": "Unniyappam",
+      "farRelated": "Evening Rain"
+    },
+    {
+      "id": "food-drink_03",
+      "main": "Sulaimani",
+      "related": "Black Tea",
+      "farRelated": "Roadside Bench"
+    },
+    {
+      "id": "food-drink_04",
+      "main": "Kulukki Sarbath",
+      "related": "Nannari Sherbet",
+      "farRelated": "Summer Queue"
+    },
+    {
+      "id": "food-drink_05",
+      "main": "Sadya",
+      "related": "Onam Feast",
+      "farRelated": "Banana Leaf"
+    },
+    {
+      "id": "food-drink_06",
+      "main": "Beef Fry",
+      "related": "Pork Roast",
+      "farRelated": "Sunday Lunch Table"
+    },
+    {
+      "id": "food-drink_07",
+      "main": "Thattu Dosa",
+      "related": "Ghee Roast",
+      "farRelated": "Midnight Craving"
+    },
+    {
+      "id": "food-drink_08",
+      "main": "Meen Curry",
+      "related": "Fish Fry",
+      "farRelated": "Coconut Grinding Stone"
+    },
+    {
+      "id": "food-drink_09",
+      "main": "Kappa",
+      "related": "Tapioca Chips",
+      "farRelated": "Toddy Shop Bench"
+    },
+    {
+      "id": "food-drink_10",
+      "main": "Payasam",
+      "related": "Ada Pradhaman",
+      "farRelated": "Wedding Finale"
+    },
+    {
+      "id": "food-drink_11",
+      "main": "Karak Chaya",
+      "related": "Sulaimani",
+      "farRelated": "Gulf Nostalgia"
+    },
+    {
+      "id": "food-drink_12",
+      "main": "Banana Chips",
+      "related": "Sharkara Varatti",
+      "farRelated": "Onam Gift Tray"
+    },
+    {
+      "id": "food-drink_13",
+      "main": "Egg Puff",
+      "related": "Chicken Roll",
+      "farRelated": "Bakery Glass Counter"
+    },
+    {
+      "id": "food-drink_14",
+      "main": "Achappam",
+      "related": "Kuzhalappam",
+      "farRelated": "Christmas Tin Box"
+    },
+    {
+      "id": "food-drink_15",
+      "main": "Avil Milk",
+      "related": "Banana Shake",
+      "farRelated": "Exam Day Breakfast"
+    }
+  ]
+}

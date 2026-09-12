@@ -1,0 +1,90 @@
+{
+  "id": "household-items",
+  "name": "Household Items",
+  "words": [
+    {
+      "id": "household-items_01",
+      "main": "Steel Tumbler",
+      "related": "Steel Plate",
+      "farRelated": "Kitchen Shelf"
+    },
+    {
+      "id": "household-items_02",
+      "main": "Pressure Cooker",
+      "related": "Mixer Grinder",
+      "farRelated": "Sunday Whistle Sound"
+    },
+    {
+      "id": "household-items_03",
+      "main": "Plastic Cover Stash",
+      "related": "Old Newspaper Pile",
+      "farRelated": "Store Room Corner"
+    },
+    {
+      "id": "household-items_04",
+      "main": "Amma's Tupperware",
+      "related": "Steel Dabba",
+      "farRelated": "Missing Lid"
+    },
+    {
+      "id": "household-items_05",
+      "main": "TV Remote",
+      "related": "Fan Remote",
+      "farRelated": "Sofa Cushion Gap"
+    },
+    {
+      "id": "household-items_06",
+      "main": "Clothesline",
+      "related": "Umbrella Stand",
+      "farRelated": "Sudden Rain"
+    },
+    {
+      "id": "household-items_07",
+      "main": "Mosquito Coil",
+      "related": "Mosquito Bat",
+      "farRelated": "Power Cut Night"
+    },
+    {
+      "id": "household-items_08",
+      "main": "Water Filter",
+      "related": "Well Pump",
+      "farRelated": "Summer Shortage"
+    },
+    {
+      "id": "household-items_09",
+      "main": "Old Landline Phone",
+      "related": "Photo Album",
+      "farRelated": "Dusty Shelf"
+    },
+    {
+      "id": "household-items_10",
+      "main": "Prayer Room Lamp",
+      "related": "Incense Stick",
+      "farRelated": "Evening Ritual"
+    },
+    {
+      "id": "household-items_11",
+      "main": "Ceiling Fan",
+      "related": "Table Fan",
+      "farRelated": "Load Shedding"
+    },
+    {
+      "id": "household-items_12",
+      "main": "Sofa Cover",
+      "related": "Curtain",
+      "farRelated": "Guest Arrival Panic"
+    },
+    {
+      "id": "household-items_13",
+      "main": "Kitchen Weighing Scale",
+      "related": "Grocery Bag",
+      "farRelated": "Ration Shop Queue"
+    },
+    {
+      "id": "household-items_14",
+      "main": "Wall Clock",
+      "related": "Calendar",
+      "farRelated": "Missed Deadline"
+    }
+  ]
+}

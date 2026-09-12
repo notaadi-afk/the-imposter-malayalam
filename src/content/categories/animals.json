@@ -1,0 +1,84 @@
+{
+  "id": "animals",
+  "name": "Animals",
+  "words": [
+    {
+      "id": "animals_01",
+      "main": "Stray Dog",
+      "related": "Street Cat",
+      "farRelated": "Night Barking"
+    },
+    {
+      "id": "animals_02",
+      "main": "Mosquito",
+      "related": "Housefly",
+      "farRelated": "Power Cut Night"
+    },
+    {
+      "id": "animals_03",
+      "main": "Crow",
+      "related": "Myna",
+      "farRelated": "Morning Balcony"
+    },
+    {
+      "id": "animals_04",
+      "main": "Leech",
+      "related": "Centipede",
+      "farRelated": "Monsoon Trekking"
+    },
+    {
+      "id": "animals_05",
+      "main": "Elephant",
+      "related": "Horse",
+      "farRelated": "Temple Festival"
+    },
+    {
+      "id": "animals_06",
+      "main": "Cow",
+      "related": "Goat",
+      "farRelated": "Village Morning"
+    },
+    {
+      "id": "animals_07",
+      "main": "Squirrel",
+      "related": "Monkey",
+      "farRelated": "Coconut Tree"
+    },
+    {
+      "id": "animals_08",
+      "main": "Peacock",
+      "related": "Parrot",
+      "farRelated": "Zoo Trip"
+    },
+    {
+      "id": "animals_09",
+      "main": "Fish",
+      "related": "Prawn",
+      "farRelated": "Local Market Bargain"
+    },
+    {
+      "id": "animals_10",
+      "main": "Snake",
+      "related": "Lizard",
+      "farRelated": "Bathroom Scream"
+    },
+    {
+      "id": "animals_11",
+      "main": "Frog",
+      "related": "Toad",
+      "farRelated": "Monsoon Puddle"
+    },
+    {
+      "id": "animals_12",
+      "main": "Ant Trail",
+      "related": "Termite",
+      "farRelated": "Sugar Jar"
+    },
+    {
+      "id": "animals_13",
+      "main": "Chicken",
+      "related": "Duck",
+      "farRelated": "Sunday Curry Choice"
+    }
+  ]
+}

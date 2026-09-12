@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  /* Explicit light color-scheme so browsers/OS-level "force dark" text
+     re-coloring (common on Android Chrome) never selectively inverts our
+     custom text colors while leaving emoji glyphs untouched — a known
+     real-world cause of "text invisible, emoji fine" bugs. */
+  color-scheme: light;
+}
+
+body {
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+  background-color: #fff8ec;
+  background-image:
+    radial-gradient(circle at 12% 8%, rgba(255, 201, 60, 0.24), transparent 42%),
+    radial-gradient(circle at 90% 12%, rgba(255, 140, 59, 0.16), transparent 45%),
+    radial-gradient(circle at 90% 90%, rgba(255, 92, 92, 0.12), transparent 42%),
+    radial-gradient(circle at 10% 90%, rgba(255, 201, 60, 0.14), transparent 40%),
+    radial-gradient(rgba(26, 23, 20, 0.05) 1px, transparent 1px);
+  background-size: auto, auto, auto, auto, 18px 18px;
+}
+
+* {
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+input,
+textarea {
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+  background: transparent;
+}
+
+@keyframes pulse-ring {
+  0% {
+    box-shadow: 0 0 0 0 rgba(255, 201, 60, 0.4);
+  }
+  100% {
+    box-shadow: 0 0 0 14px rgba(255, 201, 60, 0);
+  }
+}
+
+.pulse-ring {
+  animation: pulse-ring 1.6s ease-out infinite;
+}

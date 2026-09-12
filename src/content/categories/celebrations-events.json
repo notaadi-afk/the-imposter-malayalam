@@ -1,0 +1,96 @@
+{
+  "id": "celebrations-events",
+  "name": "Celebrations & Events",
+  "words": [
+    {
+      "id": "celebrations-events_01",
+      "main": "Wedding Reception",
+      "related": "Engagement Function",
+      "farRelated": "Stage Photo Queue"
+    },
+    {
+      "id": "celebrations-events_02",
+      "main": "Onam Sadya",
+      "related": "Vishu Kaineettam",
+      "farRelated": "Banana Leaf Row"
+    },
+    {
+      "id": "celebrations-events_03",
+      "main": "Housewarming",
+      "related": "Griha Pravesham",
+      "farRelated": "New House Smell"
+    },
+    {
+      "id": "celebrations-events_04",
+      "main": "Christmas Star",
+      "related": "Christmas Cake",
+      "farRelated": "Carol Singing Night"
+    },
+    {
+      "id": "celebrations-events_05",
+      "main": "Eid Feast",
+      "related": "Ramadan Iftar",
+      "farRelated": "Moon Sighting News"
+    },
+    {
+      "id": "celebrations-events_06",
+      "main": "Birthday Cake Cutting",
+      "related": "Anniversary Dinner",
+      "farRelated": "Surprise Party"
+    },
+    {
+      "id": "celebrations-events_07",
+      "main": "Temple Festival",
+      "related": "Church Feast",
+      "farRelated": "Loudspeaker Announcement"
+    },
+    {
+      "id": "celebrations-events_08",
+      "main": "Hartal Holiday",
+      "related": "Strike Day",
+      "farRelated": "Empty Street"
+    },
+    {
+      "id": "celebrations-events_09",
+      "main": "Election Campaign",
+      "related": "Poster Wall",
+      "farRelated": "Loudspeaker Van"
+    },
+    {
+      "id": "celebrations-events_10",
+      "main": "Family Get-together",
+      "related": "Reunion Photo",
+      "farRelated": "Old Relative's Questions"
+    },
+    {
+      "id": "celebrations-events_11",
+      "main": "Graduation Day",
+      "related": "Convocation",
+      "farRelated": "Gown Photo"
+    },
+    {
+      "id": "celebrations-events_12",
+      "main": "Naming Ceremony",
+      "related": "Baby Shower",
+      "farRelated": "Relatives' Gift Bag"
+    },
+    {
+      "id": "celebrations-events_13",
+      "main": "Sadya Rush",
+      "related": "Wedding Buffet",
+      "farRelated": "Late Lunch Line"
+    },
+    {
+      "id": "celebrations-events_14",
+      "main": "Pulikali Performance",
+      "related": "Thiruvathira Dance",
+      "farRelated": "Onam Crowd"
+    },
+    {
+      "id": "celebrations-events_15",
+      "main": "New Year Countdown",
+      "related": "Firecracker Night",
+      "farRelated": "Midnight Noise"
+    }
+  ]
+}

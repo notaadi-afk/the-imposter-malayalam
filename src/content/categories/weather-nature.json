@@ -1,0 +1,84 @@
+{
+  "id": "weather-nature",
+  "name": "Weather & Nature",
+  "words": [
+    {
+      "id": "weather-nature_01",
+      "main": "Monsoon Rain",
+      "related": "Sudden Shower",
+      "farRelated": "Wet School Bag"
+    },
+    {
+      "id": "weather-nature_02",
+      "main": "Lightning Flash",
+      "related": "Thunder Sound",
+      "farRelated": "Dark Room Fear"
+    },
+    {
+      "id": "weather-nature_03",
+      "main": "Summer Heat",
+      "related": "Humidity",
+      "farRelated": "Sweaty Shirt"
+    },
+    {
+      "id": "weather-nature_04",
+      "main": "Coconut Tree",
+      "related": "Mango Tree",
+      "farRelated": "Backyard Shade"
+    },
+    {
+      "id": "weather-nature_05",
+      "main": "Flood Water",
+      "related": "Overflowing Canal",
+      "farRelated": "Evacuated House"
+    },
+    {
+      "id": "weather-nature_06",
+      "main": "Rainbow",
+      "related": "Cloudy Sky",
+      "farRelated": "After-Rain Selfie"
+    },
+    {
+      "id": "weather-nature_07",
+      "main": "Cool Breeze",
+      "related": "Kite Flying",
+      "farRelated": "Terrace Evening"
+    },
+    {
+      "id": "weather-nature_08",
+      "main": "Foggy Morning",
+      "related": "Misty Hill",
+      "farRelated": "Blurry Photo"
+    },
+    {
+      "id": "weather-nature_09",
+      "main": "Paddy Field",
+      "related": "Backwater",
+      "farRelated": "Sunset View"
+    },
+    {
+      "id": "weather-nature_10",
+      "main": "Landslide Warning",
+      "related": "Heavy Rain Alert",
+      "farRelated": "Evacuation Notice"
+    },
+    {
+      "id": "weather-nature_11",
+      "main": "Dry Well",
+      "related": "Water Shortage",
+      "farRelated": "Summer Tanker"
+    },
+    {
+      "id": "weather-nature_12",
+      "main": "Hill Station Mist",
+      "related": "Tea Estate",
+      "farRelated": "Cold Morning Walk"
+    },
+    {
+      "id": "weather-nature_13",
+      "main": "Coconut Palm Sway",
+      "related": "Sea Breeze",
+      "farRelated": "Beach Evening"
+    }
+  ]
+}

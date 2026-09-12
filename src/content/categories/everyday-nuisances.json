@@ -1,0 +1,90 @@
+{
+  "id": "everyday-nuisances",
+  "name": "Everyday Nuisances",
+  "words": [
+    {
+      "id": "everyday-nuisances_01",
+      "main": "Power Cut",
+      "related": "Internet Outage",
+      "farRelated": "Candle Search"
+    },
+    {
+      "id": "everyday-nuisances_02",
+      "main": "Traffic Jam",
+      "related": "Pothole",
+      "farRelated": "Horn Concert"
+    },
+    {
+      "id": "everyday-nuisances_03",
+      "main": "Spam Call",
+      "related": "Loan Offer Call",
+      "farRelated": "Instant Block"
+    },
+    {
+      "id": "everyday-nuisances_04",
+      "main": "Mosquito Bite",
+      "related": "Itch Scratch",
+      "farRelated": "Coil Smoke"
+    },
+    {
+      "id": "everyday-nuisances_05",
+      "main": "WiFi Buffering",
+      "related": "Low Signal",
+      "farRelated": "Frozen Video Call"
+    },
+    {
+      "id": "everyday-nuisances_06",
+      "main": "Alarm Snooze",
+      "related": "Late Wake Up",
+      "farRelated": "Missed Bus"
+    },
+    {
+      "id": "everyday-nuisances_07",
+      "main": "Spilled Tea",
+      "related": "Stained Shirt",
+      "farRelated": "Sudden Guest"
+    },
+    {
+      "id": "everyday-nuisances_08",
+      "main": "Sudden Rain",
+      "related": "Wet Clothes",
+      "farRelated": "Missing Umbrella"
+    },
+    {
+      "id": "everyday-nuisances_09",
+      "main": "Long Queue",
+      "related": "Token Number",
+      "farRelated": "Lunch Break Rush"
+    },
+    {
+      "id": "everyday-nuisances_10",
+      "main": "Family Gossip",
+      "related": "WhatsApp Forward",
+      "farRelated": "Relative's Opinion"
+    },
+    {
+      "id": "everyday-nuisances_11",
+      "main": "Lost Keys",
+      "related": "Locked Door",
+      "farRelated": "Neighbour's Help"
+    },
+    {
+      "id": "everyday-nuisances_12",
+      "main": "Low Battery",
+      "related": "Missing Charger",
+      "farRelated": "Public Charging Point"
+    },
+    {
+      "id": "everyday-nuisances_13",
+      "main": "Stubbed Toe",
+      "related": "Loud Scream",
+      "farRelated": "Dark Room"
+    },
+    {
+      "id": "everyday-nuisances_14",
+      "main": "Broken Slipper Strap",
+      "related": "Roadside Repair",
+      "farRelated": "Late for Function"
+    }
+  ]
+}

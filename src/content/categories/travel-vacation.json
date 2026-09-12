@@ -1,0 +1,90 @@
+{
+  "id": "travel-vacation",
+  "name": "Travel & Vacation",
+  "words": [
+    {
+      "id": "travel-vacation_01",
+      "main": "Passport",
+      "related": "Visa Stamp",
+      "farRelated": "Airport Farewell"
+    },
+    {
+      "id": "travel-vacation_02",
+      "main": "Gulf Flight",
+      "related": "Layover",
+      "farRelated": "Emotional Goodbye"
+    },
+    {
+      "id": "travel-vacation_03",
+      "main": "Hill Station Trip",
+      "related": "Resort Stay",
+      "farRelated": "Cold Morning Walk"
+    },
+    {
+      "id": "travel-vacation_04",
+      "main": "Houseboat Cruise",
+      "related": "Backwater Tour",
+      "farRelated": "Sunset Photo"
+    },
+    {
+      "id": "travel-vacation_05",
+      "main": "Road Trip",
+      "related": "Highway Dhaba",
+      "farRelated": "Tea Break Stop"
+    },
+    {
+      "id": "travel-vacation_06",
+      "main": "Tourist Guide",
+      "related": "Map App",
+      "farRelated": "Getting Lost"
+    },
+    {
+      "id": "travel-vacation_07",
+      "main": "Luggage Overweight",
+      "related": "Airport Scale",
+      "farRelated": "Last Minute Repacking"
+    },
+    {
+      "id": "travel-vacation_08",
+      "main": "Boarding Pass",
+      "related": "Ticket Counter",
+      "farRelated": "Long Queue"
+    },
+    {
+      "id": "travel-vacation_09",
+      "main": "Souvenir Shop",
+      "related": "Local Market",
+      "farRelated": "Bargaining Fight"
+    },
+    {
+      "id": "travel-vacation_10",
+      "main": "Travel Sickness",
+      "related": "Window Seat",
+      "farRelated": "Motion Sickness Pill"
+    },
+    {
+      "id": "travel-vacation_11",
+      "main": "Group Trip Plan",
+      "related": "Cancelled Trip",
+      "farRelated": "Broken WhatsApp Promise"
+    },
+    {
+      "id": "travel-vacation_12",
+      "main": "Camera Roll Dump",
+      "related": "Travel Reel",
+      "farRelated": "Unedited Photos"
+    },
+    {
+      "id": "travel-vacation_13",
+      "main": "Homestay Booking",
+      "related": "Hotel Room Key",
+      "farRelated": "Wrong Address"
+    },
+    {
+      "id": "travel-vacation_14",
+      "main": "Airport Pickup",
+      "related": "Taxi Booking",
+      "farRelated": "Traffic Delay"
+    }
+  ]
+}

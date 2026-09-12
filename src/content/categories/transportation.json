@@ -1,0 +1,90 @@
+{
+  "id": "transportation",
+  "name": "Transportation",
+  "words": [
+    {
+      "id": "transportation_01",
+      "main": "KSRTC Bus",
+      "related": "Private Bus",
+      "farRelated": "Footboard Travel"
+    },
+    {
+      "id": "transportation_02",
+      "main": "Auto Rickshaw",
+      "related": "Taxi",
+      "farRelated": "Meter Argument"
+    },
+    {
+      "id": "transportation_03",
+      "main": "Train",
+      "related": "Local Bus",
+      "farRelated": "Window Seat Fight"
+    },
+    {
+      "id": "transportation_04",
+      "main": "Bicycle",
+      "related": "Scooter",
+      "farRelated": "School Route"
+    },
+    {
+      "id": "transportation_05",
+      "main": "Traveller Van",
+      "related": "School Bus",
+      "farRelated": "Tour DJ Music"
+    },
+    {
+      "id": "transportation_06",
+      "main": "Ferry",
+      "related": "Country Boat",
+      "farRelated": "Backwater Crossing"
+    },
+    {
+      "id": "transportation_07",
+      "main": "Ambulance",
+      "related": "Fire Engine",
+      "farRelated": "Sudden Siren"
+    },
+    {
+      "id": "transportation_08",
+      "main": "Royal Enfield",
+      "related": "Sports Bike",
+      "farRelated": "College Showoff"
+    },
+    {
+      "id": "transportation_09",
+      "main": "Sleeper Bus",
+      "related": "Volvo Bus",
+      "farRelated": "Overnight Journey"
+    },
+    {
+      "id": "transportation_10",
+      "main": "Jeep",
+      "related": "Tempo Traveller",
+      "farRelated": "Muddy Village Road"
+    },
+    {
+      "id": "transportation_11",
+      "main": "Metro",
+      "related": "Local Train",
+      "farRelated": "City Rush Hour"
+    },
+    {
+      "id": "transportation_12",
+      "main": "Tractor",
+      "related": "Truck",
+      "farRelated": "Paddy Field Road"
+    },
+    {
+      "id": "transportation_13",
+      "main": "Auto Stand Queue",
+      "related": "Bus Stand Queue",
+      "farRelated": "Sudden Rain"
+    },
+    {
+      "id": "transportation_14",
+      "main": "Cycle Rickshaw",
+      "related": "Handcart",
+      "farRelated": "Narrow Lane"
+    }
+  ]
+}

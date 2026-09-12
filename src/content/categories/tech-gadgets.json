@@ -1,0 +1,84 @@
+{
+  "id": "tech-gadgets",
+  "name": "Tech & Gadgets",
+  "words": [
+    {
+      "id": "tech-gadgets_01",
+      "main": "Smartphone",
+      "related": "Tablet",
+      "farRelated": "Cracked Screen"
+    },
+    {
+      "id": "tech-gadgets_02",
+      "main": "WiFi Router",
+      "related": "Modem",
+      "farRelated": "Password Forgotten"
+    },
+    {
+      "id": "tech-gadgets_03",
+      "main": "Power Bank",
+      "related": "Charger Cable",
+      "farRelated": "Low Battery Panic"
+    },
+    {
+      "id": "tech-gadgets_04",
+      "main": "Voice Note",
+      "related": "Missed Call",
+      "farRelated": "Group Chat Spam"
+    },
+    {
+      "id": "tech-gadgets_05",
+      "main": "Forwarded Message",
+      "related": "Good Morning Graphic",
+      "farRelated": "Family Group"
+    },
+    {
+      "id": "tech-gadgets_06",
+      "main": "Bluetooth Speaker",
+      "related": "Radio",
+      "farRelated": "Wedding DJ"
+    },
+    {
+      "id": "tech-gadgets_07",
+      "main": "Laptop",
+      "related": "Desktop",
+      "farRelated": "Assignment Deadline"
+    },
+    {
+      "id": "tech-gadgets_08",
+      "main": "Screenshot",
+      "related": "Status Update",
+      "farRelated": "Awkward Reply"
+    },
+    {
+      "id": "tech-gadgets_09",
+      "main": "Earphones",
+      "related": "Tangled Wire",
+      "farRelated": "Bus Journey"
+    },
+    {
+      "id": "tech-gadgets_10",
+      "main": "Online Class",
+      "related": "Video Call Freeze",
+      "farRelated": "Muted Mic"
+    },
+    {
+      "id": "tech-gadgets_11",
+      "main": "Selfie Stick",
+      "related": "Ring Light",
+      "farRelated": "Reel Shoot"
+    },
+    {
+      "id": "tech-gadgets_12",
+      "main": "Typing Indicator",
+      "related": "Blue Tick",
+      "farRelated": "Anxious Wait"
+    },
+    {
+      "id": "tech-gadgets_13",
+      "main": "Old Nokia Phone",
+      "related": "Landline",
+      "farRelated": "Dusty Drawer"
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "places-hangouts",
+  "name": "Places & Hangouts",
+  "words": [
+    {
+      "id": "places-hangouts_01",
+      "main": "Tea Shop",
+      "related": "Bakery",
+      "farRelated": "Local Gossip"
+    },
+    {
+      "id": "places-hangouts_02",
+      "main": "Toddy Shop",
+      "related": "Bar",
+      "farRelated": "Sunday Afternoon"
+    },
+    {
+      "id": "places-hangouts_03",
+      "main": "Beach",
+      "related": "Backwater",
+      "farRelated": "Sunset Photo"
+    },
+    {
+      "id": "places-hangouts_04",
+      "main": "KSRTC Stand",
+      "related": "Private Bus Stand",
+      "farRelated": "Long Queue"
+    },
+    {
+      "id": "places-hangouts_05",
+      "main": "Temple Ground",
+      "related": "Church Ground",
+      "farRelated": "Festival Speaker"
+    },
+    {
+      "id": "places-hangouts_06",
+      "main": "Shopping Mall",
+      "related": "Textile Shop",
+      "farRelated": "Onam Rush"
+    },
+    {
+      "id": "places-hangouts_07",
+      "main": "Tuition Center",
+      "related": "Library",
+      "farRelated": "Exam Season"
+    },
+    {
+      "id": "places-hangouts_08",
+      "main": "College Canteen",
+      "related": "Hostel Mess",
+      "farRelated": "Mass Bunk"
+    },
+    {
+      "id": "places-hangouts_09",
+      "main": "Barber Shop",
+      "related": "Beauty Parlour",
+      "farRelated": "Wedding Morning"
+    },
+    {
+      "id": "places-hangouts_10",
+      "main": "Petrol Bunk",
+      "related": "Auto Stand",
+      "farRelated": "Fuel Price Talk"
+    },
+    {
+      "id": "places-hangouts_11",
+      "main": "Bakery",
+      "related": "Sweet Shop",
+      "farRelated": "Glass Display Case"
+    },
+    {
+      "id": "places-hangouts_12",
+      "main": "Football Turf",
+      "related": "Cricket Ground",
+      "farRelated": "Night Match"
+    },
+    {
+      "id": "places-hangouts_13",
+      "main": "Railway Station",
+      "related": "Airport",
+      "farRelated": "Emotional Goodbye"
+    },
+    {
+      "id": "places-hangouts_14",
+      "main": "Auditorium",
+      "related": "Community Hall",
+      "farRelated": "Function Stage"
+    }
+  ]
+}

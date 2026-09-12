@@ -1,0 +1,84 @@
+{
+  "id": "occupations",
+  "name": "Occupations",
+  "words": [
+    {
+      "id": "occupations_01",
+      "main": "Auto Driver",
+      "related": "KSRTC Conductor",
+      "farRelated": "Meter Argument"
+    },
+    {
+      "id": "occupations_02",
+      "main": "Gulf Employee",
+      "related": "Nurse Abroad",
+      "farRelated": "Airport Farewell"
+    },
+    {
+      "id": "occupations_03",
+      "main": "Tuition Teacher",
+      "related": "School Teacher",
+      "farRelated": "Red Pen Marks"
+    },
+    {
+      "id": "occupations_04",
+      "main": "Electrician",
+      "related": "Plumber",
+      "farRelated": "Sudden House Visit"
+    },
+    {
+      "id": "occupations_05",
+      "main": "Politician",
+      "related": "Local Councillor",
+      "farRelated": "Poster Wall"
+    },
+    {
+      "id": "occupations_06",
+      "main": "Priest",
+      "related": "Temple Committee Member",
+      "farRelated": "Loudspeaker Announcement"
+    },
+    {
+      "id": "occupations_07",
+      "main": "Barber",
+      "related": "Tailor",
+      "farRelated": "Sunday Rush"
+    },
+    {
+      "id": "occupations_08",
+      "main": "Bank Manager",
+      "related": "Post Office Clerk",
+      "farRelated": "Long Queue"
+    },
+    {
+      "id": "occupations_09",
+      "main": "Fisherman",
+      "related": "Farmer",
+      "farRelated": "Early Morning Market"
+    },
+    {
+      "id": "occupations_10",
+      "main": "Cinema Ticket Checker",
+      "related": "Security Guard",
+      "farRelated": "Torch Light"
+    },
+    {
+      "id": "occupations_11",
+      "main": "Traffic Police",
+      "related": "MVD Officer",
+      "farRelated": "Sudden Checkpoint"
+    },
+    {
+      "id": "occupations_12",
+      "main": "Wedding Photographer",
+      "related": "Videographer",
+      "farRelated": "Drone Shot"
+    },
+    {
+      "id": "occupations_13",
+      "main": "Real Estate Agent",
+      "related": "Insurance Agent",
+      "farRelated": "Uninvited House Visit"
+    }
+  ]
+}

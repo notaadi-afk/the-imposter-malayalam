@@ -1,0 +1,84 @@
+{
+  "id": "hobbies-activities",
+  "name": "Hobbies & Activities",
+  "words": [
+    {
+      "id": "hobbies-activities_01",
+      "main": "Street Cricket",
+      "related": "Football Turf",
+      "farRelated": "Broken Window"
+    },
+    {
+      "id": "hobbies-activities_02",
+      "main": "Singing Reality Show",
+      "related": "Dance Practice",
+      "farRelated": "Stage Fright"
+    },
+    {
+      "id": "hobbies-activities_03",
+      "main": "Cooking Experiment",
+      "related": "Baking Attempt",
+      "farRelated": "Burnt Dish"
+    },
+    {
+      "id": "hobbies-activities_04",
+      "main": "Terrace Gardening",
+      "related": "Farming",
+      "farRelated": "Watering Can"
+    },
+    {
+      "id": "hobbies-activities_05",
+      "main": "Photography",
+      "related": "Reel Making",
+      "farRelated": "Perfect Angle"
+    },
+    {
+      "id": "hobbies-activities_06",
+      "main": "Fishing",
+      "related": "River Swimming",
+      "farRelated": "Muddy Clothes"
+    },
+    {
+      "id": "hobbies-activities_07",
+      "main": "Painting",
+      "related": "Sketching",
+      "farRelated": "Art Exhibition"
+    },
+    {
+      "id": "hobbies-activities_08",
+      "main": "PUBG Squad",
+      "related": "Mobile Gaming",
+      "farRelated": "Low Battery Panic"
+    },
+    {
+      "id": "hobbies-activities_09",
+      "main": "Trekking Group",
+      "related": "Camping Trip",
+      "farRelated": "Leech Bite"
+    },
+    {
+      "id": "hobbies-activities_10",
+      "main": "Cycling Club",
+      "related": "Morning Run",
+      "farRelated": "Sweaty Selfie"
+    },
+    {
+      "id": "hobbies-activities_11",
+      "main": "Window Shopping",
+      "related": "Mall Walk",
+      "farRelated": "Empty Wallet"
+    },
+    {
+      "id": "hobbies-activities_12",
+      "main": "Reading Novel",
+      "related": "Library Visit",
+      "farRelated": "Missed Bus Stop"
+    },
+    {
+      "id": "hobbies-activities_13",
+      "main": "Yoga Class",
+      "related": "Morning Meditation",
+      "farRelated": "Sunday Laziness"
+    }
+  ]
+}

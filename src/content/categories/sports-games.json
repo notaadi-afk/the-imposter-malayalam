@@ -1,0 +1,90 @@
+{
+  "id": "sports-games",
+  "name": "Sports & Games",
+  "words": [
+    {
+      "id": "sports-games_01",
+      "main": "Turf Football",
+      "related": "Street Cricket",
+      "farRelated": "Broken Streetlight"
+    },
+    {
+      "id": "sports-games_02",
+      "main": "Cricket Match",
+      "related": "Baseball Match",
+      "farRelated": "Sixer Celebration"
+    },
+    {
+      "id": "sports-games_03",
+      "main": "Badminton",
+      "related": "Tennis",
+      "farRelated": "Backyard Net"
+    },
+    {
+      "id": "sports-games_04",
+      "main": "Volleyball",
+      "related": "Basketball",
+      "farRelated": "College Ground"
+    },
+    {
+      "id": "sports-games_05",
+      "main": "Chess",
+      "related": "Carrom",
+      "farRelated": "Rainy Day Boredom"
+    },
+    {
+      "id": "sports-games_06",
+      "main": "Cards / Rummy",
+      "related": "Uno",
+      "farRelated": "Family Gathering Bet"
+    },
+    {
+      "id": "sports-games_07",
+      "main": "Tug of War",
+      "related": "Arm Wrestling",
+      "farRelated": "Onam Games"
+    },
+    {
+      "id": "sports-games_08",
+      "main": "Kabaddi",
+      "related": "Wrestling",
+      "farRelated": "School Sports Day"
+    },
+    {
+      "id": "sports-games_09",
+      "main": "Video Games",
+      "related": "Arcade",
+      "farRelated": "Power Cut Interruption"
+    },
+    {
+      "id": "sports-games_10",
+      "main": "Ludo",
+      "related": "Snakes and Ladders",
+      "farRelated": "Family Night"
+    },
+    {
+      "id": "sports-games_11",
+      "main": "Hide and Seek",
+      "related": "Tag",
+      "farRelated": "Neighbourhood Evening"
+    },
+    {
+      "id": "sports-games_12",
+      "main": "Athletics Race",
+      "related": "Relay Race",
+      "farRelated": "Sports Day Whistle"
+    },
+    {
+      "id": "sports-games_13",
+      "main": "Swimming Competition",
+      "related": "Diving",
+      "farRelated": "Pool Party"
+    },
+    {
+      "id": "sports-games_14",
+      "main": "Marbles Game",
+      "related": "Spinning Top",
+      "farRelated": "Childhood Lane"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "clothing-fashion",
+  "name": "Clothing & Fashion",
+  "words": [
+    {
+      "id": "clothing-fashion_01",
+      "main": "Mundu",
+      "related": "Lungi",
+      "farRelated": "Onam Morning"
+    },
+    {
+      "id": "clothing-fashion_02",
+      "main": "Saree",
+      "related": "Half Saree",
+      "farRelated": "Wedding Function"
+    },
+    {
+      "id": "clothing-fashion_03",
+      "main": "Gold Chain",
+      "related": "Bangles",
+      "farRelated": "Locker Visit"
+    },
+    {
+      "id": "clothing-fashion_04",
+      "main": "Flying Chappal",
+      "related": "Slipper",
+      "farRelated": "Sudden Argument"
+    },
+    {
+      "id": "clothing-fashion_05",
+      "main": "School Uniform",
+      "related": "ID Card",
+      "farRelated": "Friday Inspection"
+    },
+    {
+      "id": "clothing-fashion_06",
+      "main": "Sunglasses",
+      "related": "Cap",
+      "farRelated": "Bike Ride"
+    },
+    {
+      "id": "clothing-fashion_07",
+      "main": "Kasavu Saree",
+      "related": "Settu Mundu",
+      "farRelated": "Onam Photo"
+    },
+    {
+      "id": "clothing-fashion_08",
+      "main": "Wristwatch",
+      "related": "Bracelet",
+      "farRelated": "Late Excuse"
+    },
+    {
+      "id": "clothing-fashion_09",
+      "main": "Formal Shirt",
+      "related": "Tie",
+      "farRelated": "Interview Day"
+    },
+    {
+      "id": "clothing-fashion_10",
+      "main": "Old T-Shirt",
+      "related": "Nightwear",
+      "farRelated": "Sunday Laziness"
+    },
+    {
+      "id": "clothing-fashion_11",
+      "main": "Perfume",
+      "related": "Talcum Powder",
+      "farRelated": "Wedding Hall Crowd"
+    },
+    {
+      "id": "clothing-fashion_12",
+      "main": "Handbag",
+      "related": "Backpack",
+      "farRelated": "Airport Security Check"
+    },
+    {
+      "id": "clothing-fashion_13",
+      "main": "Raincoat",
+      "related": "Umbrella",
+      "farRelated": "Sudden Downpour"
+    }
+  ]
+}
