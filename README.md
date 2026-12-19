@@ -9,7 +9,7 @@ and a Share Game button.
 
 ## Content note
 
-The Phase 5.1 content (198 entries) has been **replaced** with a new,
+The Phase 5.1 content (207. entries) has been **replaced** with a new,
 original 207-entry database written for Phase 5.3, targeting Kerala
 everyday-life humor (college/hostel chaos, Gulf life, WhatsApp culture,
 weddings, monsoon/power-cut nuisances, food, etc.) instead of generic
